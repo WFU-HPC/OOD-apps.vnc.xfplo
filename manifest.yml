@@ -1,0 +1,10 @@
+---
+name: XFPLO
+category: Interactive Apps
+subcategory: "02. Physics, Biophysics, and Chemistry"
+role: batch_connect
+description: |
+  XFPLO is the gui for FPLO, an all-electron, Full-Potential, Local-Orbital electronic structure code using a
+  fixed atomic-like basis set.
+tile:
+  sub_caption: ""
